@@ -1,0 +1,157 @@
+{
+  "coverage": {
+    "totalUsers": 794,
+    "usersWithPersonas": 794,
+    "usersWithRecommendations": 794,
+    "coveragePercentage": 100
+  },
+  "personaDistribution": {
+    "variable-income": {
+      "count": 785,
+      "percentage": 98.86649874055415
+    },
+    "healthy-finances": {
+      "count": 5,
+      "percentage": 0.6297229219143577
+    },
+    "high-utilization": {
+      "count": 4,
+      "percentage": 0.5037783375314862
+    }
+  },
+  "recommendationsPerPersona": {
+    "variable-income": {
+      "avg": 1,
+      "min": 1,
+      "max": 1
+    },
+    "healthy-finances": {
+      "avg": 1,
+      "min": 1,
+      "max": 1
+    },
+    "high-utilization": {
+      "avg": 1,
+      "min": 1,
+      "max": 1
+    }
+  },
+  "processing": {
+    "avgTimePerUser": 0,
+    "totalRecommendations": 1588
+  },
+  "fairness": {
+    "byDemographic": {
+      "age": {
+        "30-49": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "50+": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "Under 30": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        }
+      },
+      "gender": {
+        "non-binary": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "female": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "prefer-not-to-say": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "male": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        }
+      },
+      "race": {
+        "White": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "Native American": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "Pacific Islander": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "Asian": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "Multiracial": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "Black": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "Hispanic": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        }
+      },
+      "incomeBracket": {
+        "medium": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "low": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        },
+        "high": {
+          "coverage": 100,
+          "avgRecommendations": 2
+        }
+      }
+    }
+  },
+  "explainability": {
+    "sampleRecommendations": [
+      {
+        "userId": "user_wp4t4jollna",
+        "personaType": "variable-income",
+        "recommendationType": "income-smoothing",
+        "explainability": "High income variability detected over analysis period"
+      },
+      {
+        "userId": "user_wp4t4jollna",
+        "personaType": "variable-income",
+        "recommendationType": "emergency-fund",
+        "explainability": "Emergency fund below recommended 3-month coverage"
+      },
+      {
+        "userId": "user_1gd6v204womh",
+        "personaType": "variable-income",
+        "recommendationType": "income-smoothing",
+        "explainability": "High income variability detected over analysis period"
+      },
+      {
+        "userId": "user_1gd6v204womh",
+        "personaType": "variable-income",
+        "recommendationType": "emergency-fund",
+        "explainability": "Emergency fund below recommended 3-month coverage"
+      },
+      {
+        "userId": "user_dax357go3ep",
+        "personaType": "variable-income",
+        "recommendationType": "income-smoothing",
+        "explainability": "High income variability detected over analysis period"
+      }
+    ]
+  }
+}
